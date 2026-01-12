@@ -1,0 +1,18 @@
+<h2>Invoice Recovery Cases</h2>
+<a href="/cases/new">Create New Case</a>
+<table border="1">
+  <tr>
+    <th>ID</th>
+    <th>Invoice</th>
+    <th>Amount</th>
+    <th>Status</th>
+  </tr>
+  <% cases.forEach(c => { %>
+    <tr>
+      <td><a href="/cases/<%= c.id %>"><%= c.id %></a></td>
+      <td><%= c.invoice_number %></td>
+      <td><%= c.invoice_amount %></td>
+      <td><%= c.status %></td>
+    </tr>
+  <% }) %>
+</table>
